@@ -1,0 +1,170 @@
+===== RELATÓRIO DE EXTRAÇÃO PROPORCIONAL =====
+Parâmetros:
+  RATIO            = 100 (1 frase / 100 chars)
+  MIN_FRASES       = 50
+  MAX_RATIO        = 0.20 (teto de 20% das sentenças)
+  k1               = 1.5
+  b                = 0.75
+
+Inventário (FASE 0 / FASE 1):
+  arquivo_1.txt  (Zumbi_part_01.txt) -> CHARS = 385493, sentenças = 3183, N_FRASES_ALVO = 637
+  arquivo_2.txt  (Zumbi_part_02.txt) -> CHARS = 385491, sentenças = 3801, N_FRASES_ALVO = 761
+  arquivo_3.txt  (Zumbi_part_03.txt) -> CHARS = 387287, sentenças = 4006, N_FRASES_ALVO = 802
+  arquivo_4.txt  (Zumbi_part_04.txt) -> CHARS = 387433, sentenças = 4166, N_FRASES_ALVO = 834
+  arquivo_5.txt  (Zumbi_part_05.txt) -> CHARS = 388780, sentenças = 3873, N_FRASES_ALVO = 775
+  arquivo_6.txt  (Zumbi_part_06.txt) -> CHARS = 383618, sentenças = 3792, N_FRASES_ALVO = 759
+  arquivo_7.txt  (Zumbi_part_07.txt) -> CHARS = 383812, sentenças = 3551, N_FRASES_ALVO = 711
+  arquivo_8.txt  (Zumbi_part_08.txt) -> CHARS = 383478, sentenças = 3640, N_FRASES_ALVO = 728
+  arquivo_9.txt  (Zumbi_part_09.txt) -> CHARS = 382444, sentenças = 3704, N_FRASES_ALVO = 741
+  arquivo_10.txt (Zumbi_part_10.txt) -> CHARS = 386581, sentenças = 3679, N_FRASES_ALVO = 736
+
+Resultado (FASE 4):
+  arquivo_1.txt  -> N_frases_extraidas = 637
+  arquivo_2.txt  -> N_frases_extraidas = 761
+  arquivo_3.txt  -> N_frases_extraidas = 802
+  arquivo_4.txt  -> N_frases_extraidas = 834
+  arquivo_5.txt  -> N_frases_extraidas = 775
+  arquivo_6.txt  -> N_frases_extraidas = 759
+  arquivo_7.txt  -> N_frases_extraidas = 711
+  arquivo_8.txt  -> N_frases_extraidas = 728
+  arquivo_9.txt  -> N_frases_extraidas = 741
+  arquivo_10.txt -> N_frases_extraidas = 736
+
+Total:
+  N_arquivos_lidos       = 10
+  N_sentencas_indexadas  = 37395
+  N_entidades_no_indice  = 27
+  avgdl                  = 16.0499
+  N_total_frases         = 7484
+
+Livro/assunto de origem das frases extraídas (por arquivo):
+  arquivo_1.txt:
+      Assunto 1: MetaPira Architecture & AI Engineering                      67
+      Assunto 2: Philosophy, Theology & The Universe                         54
+      Assunto 3: Biological Hardware & Neurochemistry                        42
+      Assunto 4: Gleice & Relationship Dynamics                              23
+      Assunto 5: Social Dynamics, NPCs & Reddit                              38
+      Assunto 6: Geopolitics & Cyberwarfare                                  43
+      Assunto 7: Career, Market & Exploitation                               41
+      Assunto 8: Cosmology, Physics & Entropy                                18
+      Assunto 9: Misc, Protocols & Daily Logs                                27
+      preenchimento (score global)                                           284
+  arquivo_2.txt:
+      Assunto 1: MetaPira Architecture & AI Engineering                      77
+      Assunto 2: Philosophy, Theology & The Universe                         49
+      Assunto 3: Biological Hardware & Neurochemistry                        69
+      Assunto 4: Gleice & Relationship Dynamics                              42
+      Assunto 5: Social Dynamics, NPCs & Reddit                              49
+      Assunto 6: Geopolitics & Cyberwarfare                                  37
+      Assunto 7: Career, Market & Exploitation                               34
+      Assunto 8: Cosmology, Physics & Entropy                                22
+      Assunto 9: Misc, Protocols & Daily Logs                                37
+      preenchimento (score global)                                           345
+  arquivo_3.txt:
+      Assunto 1: MetaPira Architecture & AI Engineering                      73
+      Assunto 2: Philosophy, Theology & The Universe                         58
+      Assunto 3: Biological Hardware & Neurochemistry                        57
+      Assunto 4: Gleice & Relationship Dynamics                              66
+      Assunto 5: Social Dynamics, NPCs & Reddit                              53
+      Assunto 6: Geopolitics & Cyberwarfare                                  20
+      Assunto 7: Career, Market & Exploitation                               44
+      Assunto 8: Cosmology, Physics & Entropy                                21
+      Assunto 9: Misc, Protocols & Daily Logs                                40
+      preenchimento (score global)                                           370
+  arquivo_4.txt:
+      Assunto 1: MetaPira Architecture & AI Engineering                      54
+      Assunto 2: Philosophy, Theology & The Universe                         65
+      Assunto 3: Biological Hardware & Neurochemistry                        68
+      Assunto 4: Gleice & Relationship Dynamics                              47
+      Assunto 5: Social Dynamics, NPCs & Reddit                              59
+      Assunto 6: Geopolitics & Cyberwarfare                                  55
+      Assunto 7: Career, Market & Exploitation                               34
+      Assunto 8: Cosmology, Physics & Entropy                                17
+      Assunto 9: Misc, Protocols & Daily Logs                                26
+      preenchimento (score global)                                           409
+  arquivo_5.txt:
+      Assunto 1: MetaPira Architecture & AI Engineering                      71
+      Assunto 2: Philosophy, Theology & The Universe                         48
+      Assunto 3: Biological Hardware & Neurochemistry                        46
+      Assunto 4: Gleice & Relationship Dynamics                              50
+      Assunto 5: Social Dynamics, NPCs & Reddit                              52
+      Assunto 6: Geopolitics & Cyberwarfare                                  46
+      Assunto 7: Career, Market & Exploitation                               49
+      Assunto 8: Cosmology, Physics & Entropy                                42
+      Assunto 9: Misc, Protocols & Daily Logs                                40
+      preenchimento (score global)                                           331
+  arquivo_6.txt:
+      Assunto 1: MetaPira Architecture & AI Engineering                      71
+      Assunto 2: Philosophy, Theology & The Universe                         56
+      Assunto 3: Biological Hardware & Neurochemistry                        71
+      Assunto 4: Gleice & Relationship Dynamics                              58
+      Assunto 5: Social Dynamics, NPCs & Reddit                              56
+      Assunto 6: Geopolitics & Cyberwarfare                                  29
+      Assunto 7: Career, Market & Exploitation                               66
+      Assunto 8: Cosmology, Physics & Entropy                                38
+      Assunto 9: Misc, Protocols & Daily Logs                                41
+      preenchimento (score global)                                           273
+  arquivo_7.txt:
+      Assunto 1: MetaPira Architecture & AI Engineering                      69
+      Assunto 2: Philosophy, Theology & The Universe                         51
+      Assunto 3: Biological Hardware & Neurochemistry                        48
+      Assunto 4: Gleice & Relationship Dynamics                              48
+      Assunto 5: Social Dynamics, NPCs & Reddit                              47
+      Assunto 6: Geopolitics & Cyberwarfare                                  49
+      Assunto 7: Career, Market & Exploitation                               57
+      Assunto 8: Cosmology, Physics & Entropy                                40
+      Assunto 9: Misc, Protocols & Daily Logs                                34
+      preenchimento (score global)                                           268
+  arquivo_8.txt:
+      Assunto 1: MetaPira Architecture & AI Engineering                      70
+      Assunto 2: Philosophy, Theology & The Universe                         59
+      Assunto 3: Biological Hardware & Neurochemistry                        40
+      Assunto 4: Gleice & Relationship Dynamics                              42
+      Assunto 5: Social Dynamics, NPCs & Reddit                              52
+      Assunto 6: Geopolitics & Cyberwarfare                                  40
+      Assunto 7: Career, Market & Exploitation                               46
+      Assunto 8: Cosmology, Physics & Entropy                                34
+      Assunto 9: Misc, Protocols & Daily Logs                                34
+      preenchimento (score global)                                           311
+  arquivo_9.txt:
+      Assunto 1: MetaPira Architecture & AI Engineering                      75
+      Assunto 2: Philosophy, Theology & The Universe                         70
+      Assunto 3: Biological Hardware & Neurochemistry                        38
+      Assunto 4: Gleice & Relationship Dynamics                              51
+      Assunto 5: Social Dynamics, NPCs & Reddit                              58
+      Assunto 6: Geopolitics & Cyberwarfare                                  26
+      Assunto 7: Career, Market & Exploitation                               47
+      Assunto 8: Cosmology, Physics & Entropy                                38
+      Assunto 9: Misc, Protocols & Daily Logs                                37
+      preenchimento (score global)                                           301
+  arquivo_10.txt:
+      Assunto 1: MetaPira Architecture & AI Engineering                      72
+      Assunto 2: Philosophy, Theology & The Universe                         55
+      Assunto 3: Biological Hardware & Neurochemistry                        50
+      Assunto 4: Gleice & Relationship Dynamics                              48
+      Assunto 5: Social Dynamics, NPCs & Reddit                              40
+      Assunto 6: Geopolitics & Cyberwarfare                                  39
+      Assunto 7: Career, Market & Exploitation                               33
+      Assunto 8: Cosmology, Physics & Entropy                                30
+      Assunto 9: Misc, Protocols & Daily Logs                                38
+      preenchimento (score global)                                           331
+
+Saída:
+  frases_arquivo_1.txt  ✓
+  frases_arquivo_2.txt  ✓
+  frases_arquivo_3.txt  ✓
+  frases_arquivo_4.txt  ✓
+  frases_arquivo_5.txt  ✓
+  frases_arquivo_6.txt  ✓
+  frases_arquivo_7.txt  ✓
+  frases_arquivo_8.txt  ✓
+  frases_arquivo_9.txt  ✓
+  frases_arquivo_10.txt  ✓
+
+Regras cumpridas:
+  - Frases copiadas verbatim (nunca geradas): SIM (assert texto == fonte[offset])
+  - Nenhuma tabela criada: SIM
+  - Nenhuma frase de ativação gerada: SIM
+  - Execução recursiva nos 10 arquivos (sequencial): SIM
+  - N_frases dinâmico por arquivo (não top_k fixo): SIM
+  - Comando de contagem de caracteres executado primeiro: SIM (wc --bytes)
