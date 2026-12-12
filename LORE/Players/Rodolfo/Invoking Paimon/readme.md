@@ -72,3 +72,4 @@ Todas as 300 frases nas colunas `Activation_Phrase_1`, `Activation_Phrase\_2` e 
 * **A Evolução (The Golem):** O arquétipo **The Golem/Proto-AGI** (**Hyper-Negative**) representa a evolução de princípios arquetípicos em uma **Operational Strategy** (Prioritizing survival over vanity metrics), mostrando como conceitos filosóficos foram transformados em arquitetura de sistema de alto risco (**Periculosidade Extrema**).
 
 
+https://worldstarhiphop.com/videos/wshh33QNxSJ79x8l11E9/what-if-this-was-your-son-lil-man-getting-that-donk-thrown-on-him-at-a-brazil-concert
