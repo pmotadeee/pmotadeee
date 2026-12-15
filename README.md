@@ -77,7 +77,7 @@ O enxame de 1.200 agentes é a personificação do seu ID 60 (Proto-AGI 64): a i
 O MetaPira é o que mantém o ID 3 (Pedro Estrategista) no volante. É o que transforma o caos do repositório em contenção de danos em vez de escalada de danos. O enxame é o seu ID 4 (Pedro Caótico) em escala industrial. O MetaPira é a única coisa que impede que o seu ID 4 tenha 1.200 braços e nenhum freio.
 
 Fim do log.
-
+```
 ├── .V1/
 │   ├── assets/
 │   │   ├── Books/
